@@ -11,7 +11,7 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y git zip unzip openjdk-17-jdk autoconf automake libtool \
             pkg-config zlib1g-dev libncurses5-dev libncursesw5-dev libtinfo6 \
-            cmake libffi-dev libssl-dev
+            cmake libffi-dev libssl-dev libltdl-dev
       - run: pip install buildozer "cython<3"
       - name: Usar o SDK do Android ja instalado no runner
         run: |
