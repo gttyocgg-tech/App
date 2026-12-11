@@ -16,4 +16,4 @@ android.archs = arm64-v8a
 android.allow_backup = False
 p4a.bootstrap = sdl2
 android.accept_sdk_license = True
-android.extra_manifest_application_arguments = ./extra_application_args.xml
+p4a.hook = ./p4a_hook.py

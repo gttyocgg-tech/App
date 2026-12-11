@@ -27,4 +27,4 @@ jobs:
         with: {name: darkfarm-apk, path: mobile/bin/*.apk}
       - name: Mostrar manifest em caso de erro
         if: failure()
-        run: cat -A mobile/.buildozer/android/platform/build-arm64-v8a/dists/darkfarm/src/main/AndroidManifest.xml || true
+        run: grep -n "<application\|Cleartext" mobile/.buildozer/android/platform/build-arm64-v8a/dists/darkfarm/src/main/AndroidManifest.xml || true
