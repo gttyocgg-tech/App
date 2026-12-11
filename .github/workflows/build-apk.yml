@@ -25,3 +25,6 @@ jobs:
       - run: cd mobile && java -version && yes | buildozer -v android debug
       - uses: actions/upload-artifact@v4
         with: {name: darkfarm-apk, path: mobile/bin/*.apk}
+      - name: Mostrar manifest em caso de erro
+        if: failure()
+        run: cat -A mobile/.buildozer/android/platform/build-arm64-v8a/dists/darkfarm/src/main/AndroidManifest.xml || true
